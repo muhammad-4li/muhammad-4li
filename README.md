@@ -10,17 +10,18 @@
 ## Summary
 Sr. Software Engineer with **8+ years** of full‑stack experience building robust, scalable web applications—primarily with **PHP/Laravel** and modern JS.
 I focus on clean architecture, reliable integrations, background processing (queues/workers), and shipping production features end‑to‑end.
+I also build **AI-powered product features** using the ChatGPT API—turning ideas into practical workflows and automation (including “text → form” style experiences).
 
 ---
 
 ## What I do (Freelance)
 - **Laravel/PHP**: REST/SOAP APIs, authentication/authorization, payments, reporting, PDF generation, domain workflows
+- **AI integration**: practical AI features (ChatGPT API workflows, automation-first “agentic” patterns)
 - **Vue.js**: dashboards/admin panels, complex forms, UX + performance improvements
 - **Integrations & automation**: webhooks, sync jobs, Zapier-style workflows, third‑party API integrations
 - **Async & messaging**: queues, workers, RabbitMQ, scheduled jobs
 - **Data**: MySQL, PostgreSQL, Redis
 - **Docker + CI/CD**: reproducible dev environments, smooth deployments
-- **AI integration**: practical AI features (ChatGPT API workflows, automation-first “agentic” patterns)
 
 ---
 
@@ -29,6 +30,7 @@ I do my best work as a **Senior Full‑Stack / Backend Engineer**, especially on
 - Complex backend systems, integrations, and reliability
 - Data workflows, background processing, and reporting
 - Product development requiring fast, high-quality delivery
+- AI product integration: ChatGPT-powered features, workflow design, and automation-first agentic patterns
 
 ---
 
